@@ -18,6 +18,7 @@ I'm **Ahmadou Waly NDIAYE** (aka **Sir Kane**), a software engineer based in Dak
 - **2022 – 2026**: developer, then tech lead, on Symfony / Vue.js projects at [TheCodingMachine](https://www.thecodingmachine.com/) (Paris), working remotely for European clients.
 - **2020 – 2022**: front-end developer at Sénégal Numérique (formerly ADIE), on the national portal that became [e-senegal.sn](https://e-senegal.sn).
 - **2018 – 2020**: front-end lead at CoinAfrique.
+- **2018**: internship at the Ministry of Public Service, where I built the job application platform (PGDE) and the patient records system of the civil service health centre (CMSFP).
 - **2021 – 2023**: mentor and assessor at OpenClassrooms.
 - **Speaker** at DevFest Dakar, DevFest Yamoussoukro and Hacktoberfest Galsen Dev ([talks, in French](/conferences/)).
 

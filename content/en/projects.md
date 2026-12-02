@@ -43,6 +43,28 @@ Moving the requests handled by the reclassification commission (CRCE) online: ci
 
 GIRAFE is the government's civil servant management system. e-Service offers online procedures to civil servants. I work on the evolution of both platforms.
 
+### PGDE: job application platform
+
+| | |
+|:---|:---|
+| **For** | Ministry of Public Service, Senegal |
+| **Period** | 2018 (internship) |
+| **Role** | Developer |
+| **Stack** | Symfony 3.4, Doctrine, Sonata Admin |
+
+Platform where candidates apply online for jobs in the civil service: account creation with email activation, a profile (education, region, sector, disability status) and email confirmation. On the ministry side, a back-office handles applications and tracks statistics.
+
+### CMSFP: patient records for the civil service health centre
+
+| | |
+|:---|:---|
+| **For** | Civil Service Medical and Social Centre, Senegal |
+| **Period** | 2018 (internship) |
+| **Role** | Developer |
+| **Stack** | Symfony 3.4, Doctrine, PDF generation |
+
+Medical management application for the health centre serving government employees: patient records with history and allergies, appointments, consultations and diagnoses, prescriptions, lab tests and pharmacy, with PDF printing of documents.
+
 ## Private sector clients
 
 ### Bewi

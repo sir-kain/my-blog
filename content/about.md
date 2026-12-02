@@ -15,6 +15,7 @@ Je m'appelle **Ahmadou Waly NDIAYE**, alias **Sir Kane**. Je suis ingénieur log
 - **2022 – 2026** : développeur puis lead technique Symfony / Vue.js chez [TheCodingMachine](https://www.thecodingmachine.com/) (Paris), à distance, pour des clients européens.
 - **2020 – 2022** : développeur front-end chez Sénégal Numérique (ex-ADIE), sur le portail qui est devenu [e-senegal.sn](https://e-senegal.sn).
 - **2018 – 2020** : lead front-end chez CoinAfrique.
+- **2018** : stage au Ministère de la Fonction publique, où j'ai développé la plateforme des demandes d'emploi (PGDE) et le dossier patient du Centre médico-social (CMSFP).
 - **2021 – 2023** : mentor et évaluateur chez OpenClassrooms.
 - **Conférencier** aux [DevFest Dakar et Yamoussoukro](/conferences/) et au Hacktoberfest Galsen Dev.
 

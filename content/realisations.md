@@ -45,6 +45,28 @@ Dématérialisation des demandes traitées par la Commission de reclassement (CR
 
 GIRAFE est le système de gestion des agents de l'État. e-Service propose des démarches en ligne aux agents. J'interviens sur l'évolution de ces deux plateformes.
 
+### PGDE : Plateforme de gestion des demandes d'emploi
+
+| | |
+|:---|:---|
+| **Pour** | Ministère de la Fonction publique, Sénégal |
+| **Période** | 2018 (stage) |
+| **Rôle** | Développeur |
+| **Stack** | Symfony 3.4, Doctrine, Sonata Admin |
+
+Plateforme où les candidats déposent en ligne leur demande d'emploi dans la fonction publique : création de compte avec activation par e-mail, profil (formation, région, secteur, situation de handicap), confirmation par e-mail. Côté ministère, un back-office permet de traiter les demandes et de suivre des statistiques.
+
+### CMSFP : dossier patient du Centre médico-social de la Fonction publique
+
+| | |
+|:---|:---|
+| **Pour** | Centre médico-social de la Fonction publique, Sénégal |
+| **Période** | 2018 (stage) |
+| **Rôle** | Développeur |
+| **Stack** | Symfony 3.4, Doctrine, génération de PDF |
+
+Application de gestion médicale pour le centre de santé des agents de l'État : dossiers patients avec antécédents et allergies, rendez-vous, consultations et diagnostics, ordonnances, examens de laboratoire et pharmacie, avec impression des documents en PDF.
+
 ## Clients en entreprise
 
 ### Bewi
