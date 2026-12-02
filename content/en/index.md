@@ -1,0 +1,35 @@
+---js
+const title = "Ahmadou Waly NDIAYE · Software engineer, Dakar";
+const description = "Software engineer based in Dakar, Senegal: public sector digital services, full-stack web development, legacy modernisation.";
+const eleventyNavigation = {
+	key: "English",
+	order: 6
+};
+---
+[Services](/en/services/) · [Projects](/en/projects/) · [Version française](/about/)
+
+# About me
+
+I'm **Ahmadou Waly NDIAYE** (aka **Sir Kane**), a software engineer based in Dakar, Senegal. I work on the digital transformation of the public sector.
+
+## In short
+
+- **Today**: I build digital platforms for Senegal's Ministry of Public Service, alongside its IT department (GIRAFE, e-Service, digitisation of the CRCE reclassification commission).
+- **2022 – 2026**: developer, then tech lead, on Symfony / Vue.js projects at [TheCodingMachine](https://www.thecodingmachine.com/) (Paris), working remotely for European clients.
+- **2020 – 2022**: front-end developer at Sénégal Numérique (formerly ADIE), on the national portal that became [e-senegal.sn](https://e-senegal.sn).
+- **2018 – 2020**: front-end lead at CoinAfrique.
+- **2021 – 2023**: mentor and assessor at OpenClassrooms.
+- **Speaker** at DevFest Dakar, DevFest Yamoussoukro and Hacktoberfest Galsen Dev ([talks, in French](/conferences/)).
+
+## Education and certifications
+
+- **Master's degree in Computer Science (STIC)**, Université Amadou Hampâté Bâ (UAHB), Dakar (thesis defence: December 2026).
+- **Bachelor's degree in STIC**, UAHB.
+- **Vue.js Certified Developer**: [see the certificate](https://api.certificates.dev/certificates/9ede34b4-b7b5-4c71-8af0-3d8de4e9b615/download?signature=2ec434b053b1dadfa40503641960310bc1a30b1cac4a0c1220050894d3fc8aae)
+
+## Contact
+
+- Email: [ahmadouwalyndiaye@gmail.com](mailto:ahmadouwalyndiaye@gmail.com)
+- LinkedIn: [Ahmadou Waly NDIAYE](https://www.linkedin.com/in/ndiaye-ahmadou-waly-a61056ba/)
+- GitHub: [github.com/sir-kain](https://github.com/sir-kain)
+- Résumé: [download (PDF)](/cv.pdf)
