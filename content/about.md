@@ -24,7 +24,7 @@ Le détail des projets est sur la page [Réalisations](/realisations/), et ce qu
 ## Formation et certifications
 
 - **Master 2 Informatique (STIC)**, Université Amadou Hampâté Bâ (UAHB), Dakar (soutenance en décembre 2026).
-- **Licence STIC**, UAHB.
+- **Licence STIC**, UAHB (2025), mémoire sur Cargovizion.
 - **Vue.js Certified Developer** : [voir le certificat](https://api.certificates.dev/certificates/9ede34b4-b7b5-4c71-8af0-3d8de4e9b615/download?signature=2ec434b053b1dadfa40503641960310bc1a30b1cac4a0c1220050894d3fc8aae)
 
 ## Ce blog

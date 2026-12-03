@@ -27,7 +27,7 @@ I'm **Ahmadou Waly NDIAYE** (aka **Sir Kane**), a software engineer based in Dak
 ## Education and certifications
 
 - **Master's degree in Computer Science (STIC)**, Université Amadou Hampâté Bâ (UAHB), Dakar (thesis defence: December 2026).
-- **Bachelor's degree in STIC**, UAHB.
+- **Bachelor's degree in STIC**, UAHB (2025), thesis on Cargovizion.
 - **Vue.js Certified Developer**: [see the certificate](https://api.certificates.dev/certificates/9ede34b4-b7b5-4c71-8af0-3d8de4e9b615/download?signature=2ec434b053b1dadfa40503641960310bc1a30b1cac4a0c1220050894d3fc8aae)
 
 ## Contact
