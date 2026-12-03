@@ -1,32 +1,44 @@
 ---js
 const title = "Services · Consulting assignments";
-const description = "Consulting in public sector digital transformation, full-stack web development and legacy application modernisation.";
+const description = "Consulting in software architecture, public sector platform design, business process modelling and legacy takeovers.";
 ---
 [About](/en/) · [Projects](/en/projects/) · [Version française](/services/)
 
 # Consulting assignments
 
-I'm a software engineer in Dakar with more than 8 years of experience on web projects, including several public digital service platforms in Senegal. I take on short or long assignments, on site in Dakar or remotely.
+I design digital platforms, mostly for the public sector, from understanding the need to going live. My work starts before the code: understanding the real process, choosing an architecture that will last, and writing decisions down so the team can carry them on. I take on short or long assignments, on site in Dakar or remotely.
 
 ## What I can do for you
 
-### Digitising public services (GovTech)
+### Platform architecture and design
 
-Design and deliver platforms that move administrative procedures online: citizen portals, back-offices for civil servants, approval workflows, dashboards. I worked on [e-senegal.sn](/en/projects/#e-senegal-sn) and on the digitisation of the CRCE reclassification commission at Senegal's Ministry of Public Service.
+Split a system into clear domains, choose between a modular monolith and separate services, design the data model, decide what to build and what to reuse. Every choice is recorded in an architecture decision record (ADR). Example: the [shared tools platform](/en/projects/#a-shared-tools-platform-for-the-ministry-of-public-service) of Senegal's Ministry of Public Service.
 
-### Full-stack web development
+### Digitising procedures and workflow engines
 
-Business applications with **Symfony**, **Laravel / Filament**, **Vue.js** and **Angular**, backed by **PostgreSQL** and **Docker**. From technical scoping to production.
+Model an administrative procedure (actors, steps, approvals, documents produced), then make it configurable, so that a new procedure does not require a new project. Example: the [FP-Services](/en/projects/#fp-services-a-configurable-workflow-engine-for-administrative-procedures) engine, the subject of my Master's thesis.
 
-### Legacy application modernisation
+### Identity, security and data sovereignty
+
+Single sign-on for staff (OpenID Connect), audit logs, role-based data masking, self-hosted tools so that data stays inside the institution.
+
+### Legacy takeover and modernisation
 
 Take over an ageing application, stabilise it and keep it evolving without a full rewrite. I was tech lead on a large legacy Symfony / Vue.js project for a French client at TheCodingMachine.
 
-### Web performance and team coaching
+### Team support
 
-Front-end performance audits (loading, bundling, lazy-loading), code reviews, mentoring. I was a mentor and assessor at OpenClassrooms, and I speak at GDG and DevFest events.
+Architecture and code reviews, mentoring, knowledge transfer. I was a mentor and assessor at OpenClassrooms, and I speak at GDG and DevFest events.
 
-## How I work
+## How I approach a problem
+
+1. **Understand the field before coding**: the process as it really happens, the actors, the edge cases.
+2. **Reuse before building**: a proven open source component often beats an in-house build.
+3. **Write decisions down**: every architecture choice gets an ADR, with the context and the options set aside.
+4. **Let the system enforce the rules**: database constraints, server-side checks, audit trails.
+5. **Deliver in steps**: one complete end-to-end path first, then widen.
+
+## How we work together
 
 - A free first call to understand your needs.
 - A written proposal: scope, deliverables, timeline.

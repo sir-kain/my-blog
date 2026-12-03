@@ -10,11 +10,13 @@ const eleventyNavigation = {
 
 # About me
 
-I'm **Ahmadou Waly NDIAYE** (aka **Sir Kane**), a software engineer based in Dakar, Senegal. I work on the digital transformation of the public sector.
+**Areas**: digital public infrastructure (identity, workflow, messaging), software architecture and decision records, digitisation of administrative procedures, legacy takeovers, web performance.
+
+I'm **Ahmadou Waly NDIAYE** (aka **Sir Kane**), a software engineer based in Dakar, Senegal. I design digital platforms for the public sector: understanding an administrative process, turning it into an architecture that will last, and delivering it with the team.
 
 ## In short
 
-- **Today**: I build digital platforms for Senegal's Ministry of Public Service, alongside its IT department (GIRAFE, e-Service, digitisation of the CRCE reclassification commission).
+- **Today**: at Senegal's Ministry of Public Service, I design and build a [shared tools platform](/en/projects/) (single sign-on for civil servants, video, document editing, error tracking) and the FP-Services workflow engine. I also work with the IT department on GIRAFE and e-Service.
 - **2022 – 2026**: developer, then tech lead, on Symfony / Vue.js projects at [TheCodingMachine](https://www.thecodingmachine.com/) (Paris), working remotely for European clients.
 - **2020 – 2022**: front-end developer at Sénégal Numérique (formerly ADIE), on the national portal that became [e-senegal.sn](https://e-senegal.sn).
 - **2018 – 2020**: front-end lead at CoinAfrique.

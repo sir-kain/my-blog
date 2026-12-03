@@ -7,11 +7,11 @@ const eleventyNavigation = {
 ---
 # À propos
 
-Je m'appelle **Ahmadou Waly NDIAYE**, alias **Sir Kane**. Je suis ingénieur logiciel à Dakar et je travaille sur la transformation numérique du secteur public.
+Je m'appelle **Ahmadou Waly NDIAYE**, alias **Sir Kane**. Je suis ingénieur logiciel à Dakar. Mon métier, c'est de concevoir des plateformes numériques pour le service public : comprendre un processus administratif, en tirer une architecture qui tiendra dans le temps, puis la livrer avec l'équipe.
 
 ## En bref
 
-- **Aujourd'hui** : je développe les plateformes numériques du Ministère de la Fonction publique du Sénégal avec la DSI (GIRAFE, e-Service, digitalisation de la CRCE).
+- **Aujourd'hui** : au Ministère de la Fonction publique du Sénégal, je conçois et réalise un [socle d'outils communs](/realisations/) (connexion unique des agents, visio, édition de documents, suivi des erreurs) et le moteur de workflow FP-Services. J'interviens aussi avec la DSI sur GIRAFE et e-Service.
 - **2022 – 2026** : développeur puis lead technique Symfony / Vue.js chez [TheCodingMachine](https://www.thecodingmachine.com/) (Paris), à distance, pour des clients européens.
 - **2020 – 2022** : développeur front-end chez Sénégal Numérique (ex-ADIE), sur le portail qui est devenu [e-senegal.sn](https://e-senegal.sn).
 - **2018 – 2020** : lead front-end chez CoinAfrique.
