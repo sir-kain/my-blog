@@ -78,7 +78,7 @@ An application that creates and deletes AWS resources (EC2, S3, RDS) without the
 - **MET and Atlas Blue** (clients of TheCodingMachine, 2022 – 2026): full-stack Symfony / Vue.js development.
 - **PGDE** (Ministry of Public Service, internship, 2018): platform where candidates apply online for civil service jobs, with a back-office and statistics. Symfony, Sonata Admin.
 - **CMSFP** (civil service health centre, internship, 2018): patient records with consultations, prescriptions, lab tests, pharmacy and PDF printing. Symfony.
-- **Cargovizion** (2024): shipping container tracking application.
+- **Cargovizion** (2024): shipping container tracking application, also the subject of my Bachelor's thesis.
 - **CoinAfrique** (2018 – 2020): front-end lead on a classified ads platform operating in several African countries.
 
 ## Open source

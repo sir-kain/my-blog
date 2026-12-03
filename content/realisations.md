@@ -80,7 +80,7 @@ Une application qui crée et supprime des ressources AWS (EC2, S3, RDS) sans pas
 - **MET et Atlas Blue** (clients de TheCodingMachine, 2022 – 2026) : développement full-stack Symfony / Vue.js.
 - **PGDE** (Ministère de la Fonction publique, stage, 2018) : plateforme où les candidats déposent en ligne leur demande d'emploi dans la fonction publique, avec un back-office et des statistiques. Symfony, Sonata Admin.
 - **CMSFP** (Centre médico-social de la Fonction publique, stage, 2018) : dossier patient avec consultations, ordonnances, examens, pharmacie et impression en PDF. Symfony.
-- **Cargovizion** (2024) : application de suivi de conteneurs maritimes.
+- **Cargovizion** (2024) : application de suivi de conteneurs maritimes, qui a aussi fait l'objet de mon mémoire de licence.
 - **CoinAfrique** (2018 – 2020) : lead front-end d'une plateforme de petites annonces présente dans plusieurs pays d'Afrique.
 
 ## Open source
