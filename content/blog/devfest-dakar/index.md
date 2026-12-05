@@ -16,6 +16,8 @@ tags: Web Standard & Performance, Talk
 
 ---
 
+<img src="/blog/devfest-dakar/affiche-speaker.jpg" alt="Affiche du GDG Dakar pour mon talk « L'outillage JavaScript », DevFest Dakar 2024" style="max-width:420px;width:100%;display:block;margin:0 auto;">
+
 ![Présentation de l'outillage JavaScript au DevFest Dakar 2025](./devfest-dakar.jpeg)
 
 Quand on parle d'outillage JavaScript, on parle souvent de Webpack, Vite, Rollup... sans vraiment savoir ce qu'ils font sous le capot. Au DevFest Dakar, j'ai pris le parti de décortiquer les 4 mécanismes fondamentaux derrière ces outils.

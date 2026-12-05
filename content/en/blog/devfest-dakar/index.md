@@ -17,6 +17,8 @@ tags: Web Standard & Performance, Talk
 
 ---
 
+<img src="/blog/devfest-dakar/affiche-speaker.jpg" alt="GDG Dakar poster for my talk on JavaScript tooling, DevFest Dakar 2024" style="max-width:420px;width:100%;display:block;margin:0 auto;">
+
 ![Presenting JavaScript tooling at DevFest Dakar 2025](/blog/devfest-dakar/devfest-dakar.jpeg)
 
 When we talk about JavaScript tooling, we often name Webpack, Vite, Rollup... without really knowing what they do under the hood. At DevFest Dakar, I chose to break down the four core mechanisms behind these tools.
