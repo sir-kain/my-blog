@@ -64,9 +64,11 @@ Pour chaque projet : le problème de départ, ce que j'ai conçu, et les décisi
 
 ### e-senegal.sn : le portail national des démarches en ligne
 
-<p class="cas-meta">Sénégal Numérique (ex-ADIE) · 2020 – 2022 · Développeur front-end · JavaScript, AWS</p>
+<p class="cas-meta">Sénégal Numérique (ex-ADIE) · 2020 – 2022 · Développeur front-end · HTML/CSS, Nuxt (Vue.js), AWS</p>
 
-Portail national des démarches administratives en ligne, d'abord lancé sous le nom senegal-service, aujourd'hui [e-senegal.sn](https://e-senegal.sn). J'ai travaillé sur l'interface usager et sur le déploiement sur AWS.
+Portail national des démarches administratives en ligne, d'abord lancé sous le nom Sénégal Services, aujourd'hui [e-senegal.sn](https://e-senegal.sn). Le back-end était un travail d'équipe ; le front-end, je l'ai construit seul en partant d'une page blanche, en environ trois mois : intégration de la maquette en HTML/CSS à la main, puis passage à Nuxt pour la partie dynamique. J'ai aussi travaillé sur le déploiement sur AWS.
+
+En août 2024, une internaute a partagé sur X une page du portail. J'ai répondu « J'ai build ce site de A à Z » : [le post](https://x.com/_sir_kane/status/1829916996718252103) a dépassé les 100 000 vues. La meilleure preuve qu'un service public bien conçu, les gens s'en servent.
 
 ### Cloud Resource Manager : provisionner de l'AWS depuis une interface web
 
