@@ -44,6 +44,8 @@ No JavaScript. No library. Just a native HTML attribute, supported everywhere. T
 
 The other thing I showed is the difference between "displaying an image" and "displaying an image well". A basic `<img>` sends the same JPEG to everyone: mobile, desktop, slow connection, Retina screen. That is rarely optimal.
 
+This isn't a new topic for me: I was already [posting about it on X in October 2021](https://x.com/_sir_kane/status/1448982869880320007), with the same wording.
+
 The `<picture>` element lets the browser pick the best format and size for the context:
 
 ```html

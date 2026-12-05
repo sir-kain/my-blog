@@ -43,6 +43,8 @@ Pas de JavaScript. Pas de bibliothèque. Juste un attribut HTML natif, supporté
 
 L'autre chose que j'ai montrée, c'est la différence entre "afficher une image" et "bien afficher une image". Une `<img>` basique envoie la même image JPEG à tout le monde — mobile, desktop, connexion lente, écran Retina. C'est rarement optimal.
 
+Ce n'est pas un sujet nouveau pour moi : j'en parlais déjà [sur X en octobre 2021](https://x.com/_sir_kane/status/1448982869880320007), avec la même formule.
+
 La balise `<picture>` permet de laisser le navigateur choisir le meilleur format et la meilleure taille selon le contexte :
 
 ```html

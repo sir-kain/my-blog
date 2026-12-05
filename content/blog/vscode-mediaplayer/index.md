@@ -60,6 +60,11 @@ Je me suis donc inspiré de ce projet pour structurer correctement l’extension
 
 
 
+## Ce qu'en a dit la communauté
+
+- En décembre 2020, quand [Wolof Tech](https://x.com/elibdiago/status/1342781468788088833) a publié son épisode de podcast sur JavaScript, [j'ai rappelé](https://x.com/_sir_kane/status/1342893662229983239) qu'on pouvait aussi l'écouter directement dans VS Code avec l'extension.
+- En juillet 2022, [Galsen Dev a mis l'extension en avant](https://x.com/galsendev/status/1544667638017794048) dans sa série sur les projets #MadeInSenegal.
+
 ---
 
 Si vous souhaitez explorer le code ou tester l'extension :
