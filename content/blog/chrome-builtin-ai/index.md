@@ -38,6 +38,8 @@ La taille exacte du modèle peut varier au fil des mises à jour de Chrome — a
 
 ## Ce que j'ai montré
 
+<img src="/blog/chrome-builtin-ai/demo-implementation.jpg" alt="J'explique la slide « Way to implement » : côté serveur ou côté client" style="max-width:420px;width:100%;display:block;margin:0 auto;">
+
 La partie qui a le plus intrigué la salle, c'est la simplicité du code. Appeler un LLM depuis le navigateur, ça ressemble à ça :
 
 ```javascript

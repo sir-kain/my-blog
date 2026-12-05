@@ -39,6 +39,8 @@ The exact size of the model can change with Chrome updates — currently around 
 
 ## What I showed
 
+<img src="/blog/chrome-builtin-ai/demo-implementation.jpg" alt="Walking through the “Way to implement” slide: server side vs client side" style="max-width:420px;width:100%;display:block;margin:0 auto;">
+
 The part that intrigued the room the most was how simple the code is. Calling an LLM from the browser looks like this:
 
 ```javascript
