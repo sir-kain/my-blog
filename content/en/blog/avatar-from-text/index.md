@@ -1,5 +1,5 @@
 ---
-title: "Before AI, I gave myself small challenges: an avatar generator"
+title: "A vanilla JavaScript avatar generator, three years later"
 description: In 2023, I wrote a vanilla JavaScript avatar generator from user names. Three years later, I reread it and found three instructive bugs.
 date: 2026-12-05
 tags: JavaScript, Accessibility
@@ -7,7 +7,7 @@ tags: JavaScript, Accessibility
 
 *Version française : [lire en français](/blog/avatar-from-text/)*
 
-One evening in January 2023, I had no particular topic and I missed vanilla JavaScript. So I gave myself a small challenge: generate avatars from user names, like the round initials you see everywhere when there is no photo. No framework, no library, and no AI yet to write the code for me.
+One evening in January 2023, I had no particular topic and I missed vanilla JavaScript. So I gave myself a small challenge: generate avatars from user names, like the round initials you see everywhere when there is no photo. No framework, no library.
 
 I [shared it on X](https://x.com/_sir_kane/status/1614013048569712649) with a line I still believe: no matter the size of the project, there is always something to learn in JavaScript.
 
@@ -77,7 +77,7 @@ function colorFrom(name) {
 
 ## What I take away
 
-These small challenges were never about shipping a product. They forced me to look closely at details that frameworks and AI hide today: how a colour is built, what `split` really does, what readable contrast means. I still do them, for exactly that reason.
+These small challenges were never about shipping a product. They forced me to look closely at details that frameworks usually hide: how a colour is built, what `split` really does, what readable contrast means. I still do them, for exactly that reason.
 
 ## Going further
 

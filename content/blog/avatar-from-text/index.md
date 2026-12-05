@@ -1,5 +1,5 @@
 ---
-title: "Avant l'IA, je me lançais des petits défis : un générateur d'avatars"
+title: "Un générateur d'avatars en JavaScript pur, relu trois ans après"
 description: En 2023, j'ai codé en JavaScript pur un générateur d'avatars à partir des noms. Trois ans plus tard, je le relis et j'y trouve trois bugs instructifs.
 date: 2026-12-05
 tags: JavaScript, Accessibilité
@@ -7,7 +7,7 @@ tags: JavaScript, Accessibilité
 
 *English version: [read it in English](/en/blog/avatar-from-text/)*
 
-Un soir de janvier 2023, je n'avais pas de sujet particulier et le JavaScript « vanilla » me manquait. Je me suis lancé un petit défi : générer des avatars à partir des noms des utilisateurs, comme les ronds avec initiales qu'on voit partout quand il n'y a pas de photo. Pas de framework, pas de librairie, et pas encore d'IA pour écrire le code à ma place.
+Un soir de janvier 2023, je n'avais pas de sujet particulier et le JavaScript « vanilla » me manquait. Je me suis lancé un petit défi : générer des avatars à partir des noms des utilisateurs, comme les ronds avec initiales qu'on voit partout quand il n'y a pas de photo. Pas de framework, pas de librairie.
 
 Je l'avais [partagé sur X](https://x.com/_sir_kane/status/1614013048569712649) avec une phrase que je pense toujours : peu importe la taille du projet, il y a toujours quelque chose à apprendre en JavaScript.
 
@@ -77,7 +77,7 @@ function colorFrom(name) {
 
 ## Ce que j'en retiens
 
-Ces petits défis ne servaient pas à livrer un produit. Ils m'obligeaient à regarder de près des détails que les frameworks et l'IA cachent aujourd'hui : comment se construit une couleur, ce que fait vraiment `split`, ce qu'est un contraste lisible. Je continue à en faire, justement pour ça.
+Ces petits défis ne servaient pas à livrer un produit. Ils m'obligeaient à regarder de près des détails que les frameworks cachent d'habitude : comment se construit une couleur, ce que fait vraiment `split`, ce qu'est un contraste lisible. Je continue à en faire, justement pour ça.
 
 ## Pour aller plus loin
 
