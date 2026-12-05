@@ -64,6 +64,7 @@ Le détail complet de chaque concept est dans le [compte rendu du DevFest Dakar]
 
 ## Pour aller plus loin
 
+- Le retour en images du GDG Yamoussoukro : [le post LinkedIn « ThrowBack… DevFest 2025 Yamoussoukro »](https://www.linkedin.com/feed/update/urn:li:activity:7516079073039851521/)
 - Les slides : [ouvrir en plein écran](https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/present)
 - Le code source des démos : [github.com/sir-kain/js-tools](https://github.com/sir-kain/js-tools)
 - [Code splitting avec les directives Astro](https://docs.astro.build/fr/reference/directives-reference/#directives-client)
