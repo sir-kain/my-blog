@@ -65,6 +65,12 @@ Sur la standardisation : Google a déjà proposé ces APIs à la communauté web
 
 ![Photo de groupe du Hacktoberfest Galsen Dev 2025](/blog/chrome-builtin-ai/photo-de-groupe.jpg)
 
+## Et ensuite
+
+Le sujet a continué à intéresser : le 17 mai 2026, je l'ai présenté à nouveau, en ligne cette fois, pour le **Build with AI 2026** du [GDG Dakar](https://gdg.community.dev/gdg-dakar/).
+
+<img src="/blog/chrome-builtin-ai/affiche-build-with-ai-2026.jpg" alt="Affiche du GDG Dakar pour mon talk « Chrome Built-in AI APIs », Build with AI 2026, en ligne, 17 mai 2026" style="max-width:360px;width:100%;display:block;margin:0 auto;">
+
 ## Pour aller plus loin
 
 - Le programme des talks annoncé par Galsen Dev : [le post LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7386857759075565568/) et [le site du Hacktoberfest 2025](https://hfest25.galsen.dev)

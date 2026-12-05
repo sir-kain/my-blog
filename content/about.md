@@ -17,7 +17,7 @@ Je m'appelle **Ahmadou Waly NDIAYE**, alias **Sir Kane**. Je suis ingénieur log
 - **2018 – 2020** : lead front-end chez CoinAfrique.
 - **2018** : stage au Ministère de la Fonction publique, où j'ai développé la plateforme des demandes d'emploi (PGDE) et le dossier patient du Centre médico-social (CMSFP).
 - **2021 – 2023** : mentor et évaluateur chez OpenClassrooms.
-- **Conférencier** aux [DevFest Dakar et Yamoussoukro](/conferences/) et au Hacktoberfest Galsen Dev.
+- **Conférencier** aux [DevFest Dakar et Yamoussoukro](/conferences/), au Build with AI 2026 du GDG Dakar et au Hacktoberfest Galsen Dev.
 
 Le détail des projets est sur la page [Réalisations](/realisations/), et ce que je propose en mission sur la page [Services](/services/).
 
