@@ -68,6 +68,7 @@ On standardisation: Google has already proposed these APIs to the web community 
 
 ## Going further
 
+- The talks programme announced by Galsen Dev: [the LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7386857759075565568/) and [the Hacktoberfest 2025 website](https://hfest25.galsen.dev)
 - The slides: [open full screen](https://docs.google.com/presentation/d/1AOr12gD7B9Y_7yTUVKyG6FTmrHMPdacD/present)
 - My interactive demo: [chrome-ia.netlify.app](https://chrome-ia.netlify.app/) *(Chrome required)*
 - Source code: [github.com/sir-kain/chrome-ia](https://github.com/sir-kain/chrome-ia)
