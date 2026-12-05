@@ -1,5 +1,5 @@
 ---
-title: "Mes mixins Sass pour les media queries, et ce que le CSS sait faire seul aujourd'hui"
+title: "Media queries : de Sass au CSS natif"
 description: En 2021, je démarrais tous mes projets avec des mixins Sass pour gérer les breakpoints. En 2026, le CSS natif fait presque tout le travail.
 date: 2026-12-05
 tags: Web Standard & Performance, CSS
@@ -27,7 +27,7 @@ body {
 }
 ```
 
-On lit tout de suite ce qui change selon l'écran, sans aller chercher un bloc `@media` à l'autre bout du fichier. C'était tout l'intérêt.
+On voit ce qui change selon l'écran sans chercher un bloc `@media` ailleurs dans le fichier.
 
 ## La même chose en CSS natif, en 2026
 
@@ -64,13 +64,9 @@ body {
 }
 ```
 
-Mais en décembre 2026, aucun navigateur ne le prend encore en charge ([statut](https://web-platform-dx.github.io/web-features-explorer/features/custom-media-queries/)). En attendant, je garde les valeurs en clair, ou je laisse un outil comme PostCSS faire la conversion.
+Mais en décembre 2026, aucun navigateur ne le prend encore en charge ([statut](https://web-platform-dx.github.io/web-features-explorer/features/custom-media-queries/)). En attendant, il faut garder les valeurs en clair, ou passer par PostCSS.
 
 Autre piste : pour un composant, la bonne question n'est souvent plus « quelle est la taille de l'écran ? » mais « quelle place ai-je dans mon conteneur ? ». Les **container queries** (`@container`), elles aussi disponibles partout depuis 2023, répondent à ça.
-
-## Ce que j'en retiens
-
-Mes mixins n'étaient pas une erreur : ils comblaient un manque du CSS. Le web a fini par standardiser ce que les outils faisaient à sa place. C'est pour ça que j'aime suivre les standards : un jour, le navigateur fait le travail tout seul, et on supprime une dépendance.
 
 ## Pour aller plus loin
 

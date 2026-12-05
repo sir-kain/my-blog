@@ -1,5 +1,5 @@
 ---
-title: "A vanilla JavaScript avatar generator, three years later"
+title: "Initials avatars: HSL and WCAG contrast"
 description: In 2023, I wrote a vanilla JavaScript avatar generator from user names. Three years later, I reread it and found three instructive bugs.
 date: 2026-12-05
 tags: JavaScript, Accessibility
@@ -9,7 +9,7 @@ tags: JavaScript, Accessibility
 
 One evening in January 2023, I had no particular topic and I missed vanilla JavaScript. So I gave myself a small challenge: generate avatars from user names, like the round initials you see everywhere when there is no photo. No framework, no library.
 
-I [shared it on X](https://x.com/_sir_kane/status/1614013048569712649) with a line I still believe: no matter the size of the project, there is always something to learn in JavaScript.
+I [shared it on X](https://x.com/_sir_kane/status/1614013048569712649) writing: no matter the size of the project, there is always something to learn in JavaScript.
 
 ## The challenge
 
@@ -43,7 +43,7 @@ And here is the result at the time:
 
 ## What I see rereading it in 2026
 
-It works. But with some distance, three things stand out.
+It works, but three things are wrong.
 
 **1. The random colour is not always a colour.** `Math.random() * 16777215` can return a small number. In hexadecimal it then has 5 characters instead of 6, and `#1a2b3` is not a valid CSS colour: the avatar loses its background. It's rare, but it happens about once in sixteen. And on every reload, the same person gets a different colour.
 
@@ -74,10 +74,6 @@ function colorFrom(name) {
 - The colour comes from a **hash of the name**: it stays the same across renders, and it can no longer be invalid.
 - Only the **hue** varies. With lightness fixed at 30%, white keeps a contrast of at least 4.75:1 on every hue, above the WCAG AA threshold (4.5:1).
 - In CSS, `white-space: nowrap` and a font size that adapts to the number of initials fix the wrapping.
-
-## What I take away
-
-These small challenges were never about shipping a product. They forced me to look closely at details that frameworks usually hide: how a colour is built, what `split` really does, what readable contrast means. I still do them, for exactly that reason.
 
 ## Going further
 

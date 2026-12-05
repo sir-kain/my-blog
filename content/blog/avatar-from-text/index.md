@@ -1,5 +1,5 @@
 ---
-title: "Un générateur d'avatars en JavaScript pur, relu trois ans après"
+title: "Avatars à initiales : HSL et contraste WCAG"
 description: En 2023, j'ai codé en JavaScript pur un générateur d'avatars à partir des noms. Trois ans plus tard, je le relis et j'y trouve trois bugs instructifs.
 date: 2026-12-05
 tags: JavaScript, Accessibilité
@@ -9,7 +9,7 @@ tags: JavaScript, Accessibilité
 
 Un soir de janvier 2023, je n'avais pas de sujet particulier et le JavaScript « vanilla » me manquait. Je me suis lancé un petit défi : générer des avatars à partir des noms des utilisateurs, comme les ronds avec initiales qu'on voit partout quand il n'y a pas de photo. Pas de framework, pas de librairie.
 
-Je l'avais [partagé sur X](https://x.com/_sir_kane/status/1614013048569712649) avec une phrase que je pense toujours : peu importe la taille du projet, il y a toujours quelque chose à apprendre en JavaScript.
+Je l'avais [partagé sur X](https://x.com/_sir_kane/status/1614013048569712649) en écrivant : peu importe la taille du projet, il y a toujours quelque chose à apprendre en JavaScript.
 
 ## Le défi
 
@@ -43,7 +43,7 @@ Et voilà le résultat de l'époque :
 
 ## Ce que je vois en le relisant en 2026
 
-Ça marche. Mais avec un peu de recul, trois choses me sautent aux yeux.
+Ça marche, mais trois choses posent problème.
 
 **1. La couleur aléatoire n'est pas toujours une couleur.** `Math.random() * 16777215` peut donner un petit nombre. Converti en hexadécimal, il fait alors 5 caractères au lieu de 6, et `#1a2b3` n'est pas une couleur CSS valide : l'avatar n'a plus de fond. C'est rare, mais ça arrive environ une fois sur seize. Et à chaque rechargement, la même personne change de couleur.
 
@@ -74,10 +74,6 @@ function colorFrom(name) {
 - La couleur vient d'un **hash du nom** : elle est stable d'un affichage à l'autre, et on ne génère plus de valeur invalide.
 - On ne fait varier que la **teinte**. Avec une luminosité fixée à 30 %, le blanc garde un contraste d'au moins 4,75:1 sur toutes les teintes, au-dessus du seuil AA des WCAG (4,5:1).
 - Côté CSS, un `white-space: nowrap` et une taille de police adaptée au nombre d'initiales règlent le retour à la ligne.
-
-## Ce que j'en retiens
-
-Ces petits défis ne servaient pas à livrer un produit. Ils m'obligeaient à regarder de près des détails que les frameworks cachent d'habitude : comment se construit une couleur, ce que fait vraiment `split`, ce qu'est un contraste lisible. Je continue à en faire, justement pour ça.
 
 ## Pour aller plus loin
 

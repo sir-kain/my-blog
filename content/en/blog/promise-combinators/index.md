@@ -92,9 +92,9 @@ The source code and the interactive showcase are on [github.com/sir-kain/promise
 
 ## And in plain words?
 
-When I shared the demo on [LinkedIn](https://www.linkedin.com/posts/ndiaye-ahmadou-waly-a61056ba_javascript-ugcPost-7230581543780466688-52F1/) and [X](https://x.com/_sir_kane/status/1824800762536382596), it got a little over 2,200 views on X and about thirty reactions on LinkedIn. But my favourite comment came from someone who is not a developer: "What does that mean, in plain words?"
+When I shared the demo on [LinkedIn](https://www.linkedin.com/posts/ndiaye-ahmadou-waly-a61056ba_javascript-ugcPost-7230581543780466688-52F1/) and [X](https://x.com/_sir_kane/status/1824800762536382596), someone who isn't a developer asked in the comments: "What does that mean, in plain words?"
 
-Fair question. Imagine you order food from three restaurants at the same time:
+Imagine you order food from three restaurants at the same time:
 
 - **`Promise.all`**: you wait for all three dishes before sitting down. If a single restaurant cancels, dinner is ruined.
 - **`Promise.any`**: you eat the first dish that arrives. You only go hungry if all three cancel.

@@ -22,6 +22,10 @@ Blog personnel d'**Ahmadou Waly NDIAYE** (alias Sir Kane), développeur web.
 
 **Ton général** : personnel, direct, sans jargon inutile. Pas d'article encyclopédique — on partage une expérience vécue.
 
+**Titres** : courts, et ils nomment directement la techno ou le standard web dont parle l'article (ex. « Media queries : de Sass au CSS natif », « is-land et Lit avec Eleventy »). Pas de titre narratif ni de référence à l'IA.
+
+**Pas de contenu « IA slop »** : pas de phrase de remplissage, pas de morale en conclusion, pas de formule toute faite (« Bonne question », « C'était tout l'intérêt »), pas de liste en gras à rallonge. Ne jamais prêter à Waly un avis, un ressenti ou une habitude qu'il n'a pas exprimé : s'en tenir à son code, ses posts et ce qu'il a dit.
+
 **Déployé sur** : [ahmadouwalyndiaye.dev](https://ahmadouwalyndiaye.dev)
 
 ---

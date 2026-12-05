@@ -1,5 +1,5 @@
 ---
-title: "Quand ma démo is-land est passée dans l'Eleventy Changelog"
+title: "is-land et Lit avec Eleventy"
 description: En 2022, j'ai converti une vieille app interactive en site Eleventy avec le web component is-land et mes composants Lit. Zach Leatherman l'a montrée dans l'Eleventy Changelog №17.
 date: 2026-12-05
 tags: Web Standard & Performance, Eleventy, Web Components
@@ -35,13 +35,11 @@ Avant, tout se faisait dans le navigateur : la page arrivait vide, un `fetch` al
 
 Le reste de la page reste du HTML statique. Seules les îles chargent du JavaScript, et seulement quand on en a besoin.
 
-**Les îles se parlent par des événements.** Quand on choisit une offre, `cc-variant` émet un `CustomEvent`. Un petit script crée alors à la volée de nouvelles îles pour les tailles, puis pour le panier, et le compteur se met à jour à chaque ajout ou suppression. Pas de store, pas de framework : des événements du navigateur.
+**Les îles se parlent par des événements.** Quand on choisit une offre, `cc-variant` émet un `CustomEvent`. Un petit script crée alors à la volée de nouvelles îles pour les tailles, puis pour le panier, et le compteur se met à jour à chaque ajout ou suppression.
 
 ## Ce que j'en ai retenu
 
-- **L'intégration avec des web components existants était simple.** Je n'ai pas réécrit mes composants Lit : je les ai juste posés dans des îles.
-- **L'expérience de développement était agréable.** Eleventy pour le HTML et les données, `is-land` pour l'hydratation, et c'est tout.
-- **Les îles, c'est une question de « quand ».** C'est la même idée que dans mon talk sur le [lazy-loading](/blog/lazy-loading/) : ne charger le JavaScript qu'au moment où il sert.
+L'intégration de mes composants Lit a été simple : je ne les ai pas réécrits, je les ai posés dans des îles. Et l'expérience de développement était bonne. C'est la même idée que dans mon talk sur le [lazy-loading](/blog/lazy-loading/) : ne charger le JavaScript qu'au moment où il sert.
 
 Aujourd'hui, la démo en ligne ne charge plus les offres, mais le code est toujours sur GitHub.
 

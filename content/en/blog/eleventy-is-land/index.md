@@ -1,5 +1,5 @@
 ---
-title: "When my is-land demo made it into the Eleventy Changelog"
+title: "is-land and Lit with Eleventy"
 description: In 2022, I turned an old interactive app into an Eleventy site using the is-land web component and my existing Lit components. Zach Leatherman showed it in Eleventy Changelog №17.
 date: 2026-12-05
 tags: Web Standard & Performance, Eleventy, Web Components
@@ -35,13 +35,11 @@ Before, everything happened in the browser: the page arrived empty, a `fetch` lo
 
 The rest of the page stays static HTML. Only the islands load JavaScript, and only when needed.
 
-**Islands talk through events.** When you pick an offer, `cc-variant` dispatches a `CustomEvent`. A small script then creates new islands on the fly for the sizes, then for the cart, and the counter updates on every add or remove. No store, no framework: just browser events.
+**Islands talk through events.** When you pick an offer, `cc-variant` dispatches a `CustomEvent`. A small script then creates new islands on the fly for the sizes, then for the cart, and the counter updates on every add or remove.
 
 ## What I took away
 
-- **Integrating existing web components was easy.** I didn't rewrite my Lit components: I just placed them inside islands.
-- **The developer experience was pleasant.** Eleventy for HTML and data, `is-land` for hydration, and that's it.
-- **Islands are a question of "when".** It's the same idea as in my [lazy loading](/en/blog/lazy-loading/) talk: only load JavaScript at the moment it's useful.
+Integrating my Lit components was easy: I didn't rewrite them, I placed them inside islands. And the developer experience was good. It's the same idea as in my [lazy loading](/en/blog/lazy-loading/) talk: only load JavaScript when it's needed.
 
 Today the live demo no longer loads the offers, but the code is still on GitHub.
 

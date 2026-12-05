@@ -66,7 +66,7 @@ For each project: the problem I started from, what I designed, and the decisions
 
 Senegal's national portal for online administrative procedures, first launched as Sénégal Services, now [e-senegal.sn](https://e-senegal.sn). The back end was a team effort; I built the front end alone from a blank page in about three months: hand-coded HTML/CSS from the mockup, then moved to Nuxt for the dynamic parts. I also worked on the AWS deployment.
 
-In August 2024, someone shared a page of the portal on X. I replied "I built this site from A to Z": [the post](https://x.com/_sir_kane/status/1829916996718252103) passed 100,000 views. Good proof that people do use a well-designed public service.
+In August 2024, someone shared a page of the portal on X. I replied "I built this site from A to Z": [the post](https://x.com/_sir_kane/status/1829916996718252103) passed 100,000 views.
 
 ### Cloud Resource Manager: provisioning AWS from a web interface
 
