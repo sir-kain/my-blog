@@ -6,7 +6,7 @@ tags: Web Standard & Performance
 ---
 
 
-<video src="/blog/promise-combinators/promise-strategies.mp4" width="100%" style="border-radius:8px;" autoplay loop muted playsinline></video>
+<video class="lazy-video" preload="none" data-src="/blog/promise-combinators/promise-strategies.mp4" width="100%" style="border-radius:8px;aspect-ratio:1280 / 720;" loop muted playsinline></video>
 
 *Version française : [Les combinateurs de promesses en JavaScript](/blog/promise-combinators/)*
 

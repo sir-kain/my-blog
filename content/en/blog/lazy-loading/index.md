@@ -6,7 +6,7 @@ tags: Web Standard & Performance, Talk
 ---
 
 
-<iframe src="https://docs.google.com/presentation/d/1UhLKGDT5KhIEVRGLFDIIyUtN8A1uzNbd/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
+<iframe loading="lazy" src="https://docs.google.com/presentation/d/1UhLKGDT5KhIEVRGLFDIIyUtN8A1uzNbd/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
 
 | | |
 |:---|:---|

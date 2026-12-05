@@ -5,7 +5,7 @@ date: 2025-12-13
 tags: Web Standard & Performance, Talk
 ---
 
-<iframe src="https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
+<iframe loading="lazy" src="https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
 
 | | |
 |:---|:---|
@@ -25,8 +25,8 @@ Faire le déplacement jusqu'en Côte d'Ivoire, c'était l'occasion de rencontrer
 J'ai beaucoup aimé cette journée.
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:1.5em 0;">
-  <video src="/blog/devfest-yamoussoukro/salle.mp4" width="100%" style="border-radius:8px;" autoplay loop muted playsinline aria-label="La salle pendant le talk"></video>
-  <video src="/blog/devfest-yamoussoukro/stade.mp4" width="100%" style="border-radius:8px;" autoplay loop muted playsinline aria-label="L'ambiance au Stade Charles Konan Banny"></video>
+  <video class="lazy-video" preload="none" data-src="/blog/devfest-yamoussoukro/salle.mp4" width="100%" style="border-radius:8px;aspect-ratio:540 / 960;" loop muted playsinline aria-label="La salle pendant le talk"></video>
+  <video class="lazy-video" preload="none" data-src="/blog/devfest-yamoussoukro/stade.mp4" width="100%" style="border-radius:8px;aspect-ratio:480 / 848;" loop muted playsinline aria-label="L'ambiance au Stade Charles Konan Banny"></video>
 </div>
 
 ![Slide sur le code splitting pendant le talk](talk-3.jpg)

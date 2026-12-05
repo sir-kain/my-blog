@@ -15,6 +15,6 @@ J'interviens comme conférencier dans les communautés tech d'Afrique de l'Ouest
 | 13 décembre 2025 | DevFest Yamoussoukro (Côte d'Ivoire) | [L'outillage JavaScript](/blog/devfest-yamoussoukro/) |
 | 5 décembre 2025 | TheCodingMachine, en ligne | [Le lazy-loading](/blog/lazy-loading/) |
 | 25 octobre 2025 | Hacktoberfest Galsen Dev, UCAD, Dakar | [Les API IA intégrées à Chrome](/blog/chrome-builtin-ai/) |
-| 13 janvier 2025 | DevFest Dakar | [L'outillage JavaScript : les bundlers](/blog/devfest-dakar/) |
+| 11 janvier 2025 | DevFest Dakar | [L'outillage JavaScript : les bundlers](/blog/devfest-dakar/) |
 
 Vous organisez un événement et cherchez un intervenant ? [Écrivez-moi](mailto:ahmadouwalyndiaye@gmail.com).

@@ -7,11 +7,11 @@ tags: Web Standard & Performance, Talk
 
 *English version: [read it in English](/en/blog/devfest-dakar/)*
 
-<iframe src="https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
+<iframe loading="lazy" src="https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
 
 | | |
 |:---|:---|
-| **Date** | 13 janvier 2025 |
+| **Date** | 11 janvier 2025 |
 | **Lieu** | Hôtel Sea Plaza, Dakar — <img src="/img/devfest.png" alt="DevFest" width="32" eleventy:ignore> [DevFest Dakar](https://gdg.community.dev/gdg-dakar/) |
 
 ---
