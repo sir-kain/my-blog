@@ -2,7 +2,7 @@
 title: "My Sass mixins for media queries, and what CSS can do on its own today"
 description: In 2021, I started every project with Sass mixins to handle breakpoints. In 2026, native CSS does almost all of the work.
 date: 2026-12-05
-tags: CSS, Web Standard & Performance
+tags: Web Standard & Performance, CSS
 ---
 
 *Version française : [lire en français](/blog/media-queries-sass-css-natif/)*
