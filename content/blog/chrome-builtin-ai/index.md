@@ -18,9 +18,13 @@ Demo : [chrome-ia.netlify.app](https://chrome-ia.netlify.app/)
 
 ---
 
+![Pendant mon talk sur les API IA intégrées à Chrome au Hacktoberfest Galsen Dev](/blog/chrome-builtin-ai/talk.jpg)
+
 Le 25 octobre 2025, [Galsen Dev](https://galsen.dev/) organisait son Hacktoberfest à la FST de l'UCAD. J'ai eu un slot pour présenter quelque chose que je suivais depuis un moment dans ma veille : les **APIs IA intégrées directement dans Chrome**.
 
 Le sujet a bien résonné dans la salle, alors j'en fais un résumé ici.
+
+![La salle à la FST de l'UCAD](/blog/chrome-builtin-ai/salle.jpg)
 
 > **Prérequis indispensable** : avant tout, il faut rejoindre le [Early Preview Program (EPP)](https://developer.chrome.com/docs/ai/join-epp). Sans ça, les APIs ne sont tout simplement pas disponibles dans le navigateur.
 
@@ -56,6 +60,8 @@ Ce qui m'a convaincu que c'est une direction sérieuse : **Bluesky l'utilise dé
 C'est encore en **early preview**, pas activé par défaut. Donc pas question de l'utiliser en prod sans fallback. Mais c'est une direction qui mérite d'être suivie de près, surtout pour ceux qui construisent des apps où la confidentialité et le mode offline comptent.
 
 Sur la standardisation : Google a déjà proposé ces APIs à la communauté web et les a soumises au **[W3C](https://www.w3.org/standards/about/)** et au **[Web Incubator Community Group (WICG)](https://wicg.io/)** pour discussion. L'objectif à terme est qu'elles fonctionnent dans tous les navigateurs, pas seulement Chrome.
+
+![Photo de groupe du Hacktoberfest Galsen Dev 2025](/blog/chrome-builtin-ai/photo-de-groupe.jpg)
 
 ## Pour aller plus loin
 

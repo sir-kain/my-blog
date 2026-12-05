@@ -19,9 +19,13 @@ Demo: [chrome-ia.netlify.app](https://chrome-ia.netlify.app/)
 
 ---
 
+![Giving my talk on Chrome built-in AI APIs at Hacktoberfest Galsen Dev](/blog/chrome-builtin-ai/talk.jpg)
+
 On 25 October 2025, [Galsen Dev](https://galsen.dev/) held its Hacktoberfest at the FST of UCAD. I had a slot to present something I had been following for a while in my tech watch: the **AI APIs built directly into Chrome**.
 
 The topic resonated well with the room, so here is a summary.
+
+![The room at the FST, UCAD](/blog/chrome-builtin-ai/salle.jpg)
 
 > **Before you start**: Translator, Language Detector and Summarizer are stable since Chrome 138, and the Prompt API is available to web pages since Chrome 148 ([status](https://developer.chrome.com/docs/ai/built-in-apis)). Check the [hardware requirements](https://developer.chrome.com/docs/ai/get-started) first: desktop only, 22 GB of free storage, and a GPU with more than 4 GB of VRAM or 16 GB of RAM.
 
@@ -57,6 +61,8 @@ What convinced me this is a serious direction: **Bluesky already uses it** to tr
 Translator, Summarizer and Language Detector are now stable, and the Prompt API is open to web pages. But the hardware requirements are high: on many machines, and on every phone, the model will not be available. So no production use without a fallback. Still, it is a direction worth following closely, especially for those building apps where privacy and offline mode matter.
 
 On standardisation: Google has already proposed these APIs to the web community and submitted them to the **[W3C](https://www.w3.org/standards/about/)** and the **[Web Incubator Community Group (WICG)](https://wicg.io/)** for discussion. The long-term goal is for them to work in every browser, not just Chrome.
+
+![Group photo at Hacktoberfest Galsen Dev 2025](/blog/chrome-builtin-ai/photo-de-groupe.jpg)
 
 ## Going further
 
