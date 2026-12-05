@@ -2,7 +2,7 @@
 const title = "Projects";
 const description = "Case studies: designing and architecting digital platforms for the public sector in Senegal, and taking over legacy projects for European clients.";
 ---
-[About](/en/) · [Services](/en/services/) · [Version française](/realisations/)
+[About](/en/) · [Services](/en/services/) · [Articles](/en/blog/) · [Version française](/realisations/)
 
 # Projects
 

@@ -6,7 +6,7 @@ const eleventyNavigation = {
 	order: 6
 };
 ---
-[Services](/en/services/) · [Projects](/en/projects/) · [Version française](/about/)
+[Services](/en/services/) · [Projects](/en/projects/) · [Articles](/en/blog/) · [Version française](/about/)
 
 # About me
 

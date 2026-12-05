@@ -5,6 +5,8 @@ date: 2025-10-25
 tags: Web Standard & Performance, AI, Talk
 ---
 
+*English version: [read it in English](/en/blog/chrome-builtin-ai/)*
+
 <iframe src="https://docs.google.com/presentation/d/1AOr12gD7B9Y_7yTUVKyG6FTmrHMPdacD/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
 
 | | |

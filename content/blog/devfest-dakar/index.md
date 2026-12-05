@@ -5,6 +5,8 @@ date: 2025-01-13
 tags: Web Standard & Performance, Talk
 ---
 
+*English version: [read it in English](/en/blog/devfest-dakar/)*
+
 <iframe src="https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/embed?start=false&loop=false" width="100%" height="420" style="border:none;border-radius:8px;" allowfullscreen></iframe>
 
 | | |

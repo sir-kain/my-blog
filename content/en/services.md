@@ -2,7 +2,7 @@
 const title = "Services · Consulting assignments";
 const description = "Consulting in software architecture, public sector platform design, business process modelling and legacy takeovers.";
 ---
-[About](/en/) · [Projects](/en/projects/) · [Version française](/services/)
+[About](/en/) · [Projects](/en/projects/) · [Articles](/en/blog/) · [Version française](/services/)
 
 # Consulting assignments
 
