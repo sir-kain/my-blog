@@ -89,6 +89,19 @@ C'est le combinateur le plus "safe". Utile quand les tâches sont indépendantes
 
 Le code source et le showcase interactif sont dispo sur [github.com/sir-kain/promise-combinator](https://github.com/sir-kain/promise-combinator) — la démo permet de rejouer les scénarios pour voir les résultats en conditions réelles.
 
+## Et en langage humain ?
+
+Quand j'ai partagé la démo sur [LinkedIn](https://www.linkedin.com/posts/ndiaye-ahmadou-waly-a61056ba_javascript-ugcPost-7230581543780466688-52F1/) et [X](https://x.com/_sir_kane/status/1824800762536382596), elle a fait un peu plus de 2 200 vues sur X et une trentaine de réactions sur LinkedIn. Mais le commentaire que j'ai préféré venait d'une personne qui n'est pas développeuse : « Ça veut dire quoi, en langage humain ? »
+
+Bonne question. Imagine que tu commandes à manger dans trois restaurants en même temps :
+
+- **`Promise.all`** : tu attends les trois plats avant de passer à table. Si un seul restaurant annule, le repas est raté.
+- **`Promise.any`** : tu manges le premier plat qui arrive. Tu ne restes le ventre vide que si les trois annulent.
+- **`Promise.race`** : tu réagis au tout premier message reçu, que ce soit « le livreur arrive » ou « commande annulée ».
+- **`Promise.allSettled`** : tu attends la réponse des trois, puis tu fais le bilan : ce qui est arrivé, ce qui a été annulé, et pourquoi.
+
+C'est exactement ce que fait une application quand elle lance plusieurs tâches à la fois : charger des données, envoyer des notifications, interroger plusieurs serveurs.
+
 ## Pour aller plus loin
 
 - [MDN — Promise combinators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)

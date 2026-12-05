@@ -120,6 +120,8 @@ document.querySelector('button').addEventListener("click", async () => {
 
 Frameworks add their own abstractions on top: `defineAsyncComponent` in Vue, `client:` directives in Astro (`client:load`, `client:idle`, `client:visible`...).
 
+![Group photo at DevFest Dakar, Seanema, Sea Plaza](/blog/devfest-dakar/photo-de-groupe.jpg)
+
 ## Going further
 
 - The slides: [open full screen](https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/present)

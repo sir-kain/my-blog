@@ -119,6 +119,8 @@ Le fichier `hello.js` n'est téléchargé qu'au clic. Avant ça, zéro requête.
 
 Les frameworks ont leurs propres abstractions par-dessus : `defineAsyncComponent` en Vue, les `client:` directives en Astro (`client:load`, `client:idle`, `client:visible`...).
 
+![Photo de groupe au DevFest Dakar, au Seanema du Sea Plaza](/blog/devfest-dakar/photo-de-groupe.jpg)
+
 ## Pour aller plus loin
 
 - Les slides : [ouvrir en plein écran](https://docs.google.com/presentation/d/1pxSYyPwBO1oXnx7nU0klt_atwqYBsA3SgAU1M7DkJ2g/present)

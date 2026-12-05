@@ -90,6 +90,19 @@ It is the "safest" combinator. Useful when tasks are independent and you want to
 
 The source code and the interactive showcase are on [github.com/sir-kain/promise-combinator](https://github.com/sir-kain/promise-combinator). The demo lets you replay scenarios and see the results in real conditions.
 
+## And in plain words?
+
+When I shared the demo on [LinkedIn](https://www.linkedin.com/posts/ndiaye-ahmadou-waly-a61056ba_javascript-ugcPost-7230581543780466688-52F1/) and [X](https://x.com/_sir_kane/status/1824800762536382596), it got a little over 2,200 views on X and about thirty reactions on LinkedIn. But my favourite comment came from someone who is not a developer: "What does that mean, in plain words?"
+
+Fair question. Imagine you order food from three restaurants at the same time:
+
+- **`Promise.all`**: you wait for all three dishes before sitting down. If a single restaurant cancels, dinner is ruined.
+- **`Promise.any`**: you eat the first dish that arrives. You only go hungry if all three cancel.
+- **`Promise.race`**: you react to the very first message you get, whether it is "the driver is on the way" or "order cancelled".
+- **`Promise.allSettled`**: you wait for an answer from all three, then take stock: what arrived, what was cancelled, and why.
+
+That is exactly what an app does when it runs several tasks at once: loading data, sending notifications, calling several servers.
+
 ## Going further
 
 - [MDN — Promise combinators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
