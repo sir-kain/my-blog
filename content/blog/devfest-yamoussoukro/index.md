@@ -14,6 +14,8 @@ tags: Web Standard & Performance, Talk
 
 ---
 
+<img src="affiche-speaker.jpg" alt="Affiche du GDG Yamoussoukro pour mon talk « Le moteur caché derrière ton framework front-end : les bundlers », DevFest Yamoussoukro, 13 décembre 2025" style="max-width:420px;width:100%;display:block;margin:0 auto;">
+
 ![Pendant le talk sur l'outillage JavaScript au DevFest Yamoussoukro](talk-1.jpg)
 
 J'avais déjà présenté ce talk sur l'outillage JavaScript au [DevFest Dakar](/blog/devfest-dakar/) en janvier. Quand l'opportunité s'est présentée de le faire à Yamoussoukro, j'ai pas hésité.
