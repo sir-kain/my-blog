@@ -11,7 +11,7 @@ In August 2022, Eleventy had just released [`is-land`](https://github.com/11ty/i
 
 Two days later, Zach Leatherman, the creator of Eleventy, showed my demo live in [Eleventy Changelog №17](https://www.youtube.com/watch?v=hJAtWQ9nmKU). I filmed it with my phone:
 
-<video preload="metadata" src="/blog/eleventy-is-land/eleventy-changelog-17.mp4" width="100%" style="border-radius:8px;max-width:360px;display:block;margin:0 auto;" controls muted playsinline></video>
+<video preload="metadata" src="/blog/eleventy-is-land/eleventy-changelog-17.mp4" width="100%" style="border-radius:8px;max-width:360px;display:block;margin:0 auto;" controls playsinline></video>
 
 ## The starting app
 
